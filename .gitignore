@@ -1,0 +1,25 @@
+# Maven
+**/target/
+
+# Java
+*.class
+
+# Logs
+*.log
+
+# IDE
+.metadata/
+.settings/
+.project
+.classpath
+.idea/
+*.iml
+
+# Secrets
+.env
+.env.*
+application-local.properties
+
+# OS
+.DS_Store
+Thumbs.db
